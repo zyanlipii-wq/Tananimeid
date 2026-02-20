@@ -1,0 +1,70 @@
+/* Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background: #000;
+  color: #fff;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Safe area for notch */
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Scrollbar hide */
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  background: transparent;
+}
+
+/* Animations */
+@keyframes rgb {
+  0% { color: #ff0000; text-shadow: 0 0 10px #ff0000; }
+  33% { color: #00ff00; text-shadow: 0 0 10px #00ff00; }
+  66% { color: #0000ff; text-shadow: 0 0 10px #0000ff; }
+  100% { color: #ff0000; text-shadow: 0 0 10px #ff0000; }
+}
+
+.rgb-text {
+  animation: rgb 3s linear infinite;
+}
+
+/* Line clamp */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Active states */
+button:active {
+  opacity: 0.7;
+  transform: scale(0.98);
+}
+
+/* Video player fullscreen */
+video::-webkit-media-controls {
+  background: rgba(0,0,0,0.5);
+}
+
+/* Selection */
+::selection {
+  background: #0A84FF;
+  color: white;
+}
